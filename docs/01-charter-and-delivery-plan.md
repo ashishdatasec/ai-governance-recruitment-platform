@@ -24,13 +24,13 @@ The recruitment use case was escalated for a high-risk classification review, be
 
 | Role | Accountability |
 |---|---|
-| Programme lead (me) | Overall delivery, schedule, budget, steering, decisions, escalation, closure |
+| AI Governance Lead and programme lead (me) | Technical assurance standard (risk method, control objectives, test approach, evidence criteria), review and challenge of scoring and test results, overall delivery, schedule, budget, steering, decisions, escalation, closure |
 | Business analyst and process lead | Requirements, process maps, workshops, procedures |
 | ISO/IEC 42001 lead | Management system structure, policies, control mapping, audit readiness |
 | AI risk and model governance specialist | AI inventory, impact and risk assessment, lifecycle, risk treatment |
 | Cybersecurity specialist | Threat review, access, logging, supplier security, incident controls |
 | Data and AI testing analyst | Data quality, performance, fairness and validation tests |
-| PMO and documentation coordinator | RAID log, evidence repository, minutes, document control, training |
+| PMO and documentation lead | RAID log, evidence repository and indexing, minutes, document control, training records |
 
 Outside the delivery team: client-appointed counsel, the independent auditor and executive governance authorities.
 

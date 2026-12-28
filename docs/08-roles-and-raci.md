@@ -6,13 +6,13 @@ R = does the work, A = accountable, C = consulted, I = informed.
 
 | Role | Side | Main job |
 |---|---|---|
-| Programme lead (me) | Delivery | Plan, scope, schedule, cost, stakeholders, governance, reviews, escalation, closure |
+| AI Governance Lead and programme lead (me) | Delivery | Technical assurance standard, review and challenge of risk scoring and test results, plan, scope, schedule, cost, stakeholders, governance, escalation, closure |
 | Process and requirements lead | Delivery | Workshops, process maps, procedures |
 | ISO/IEC 42001 lead | Delivery | Management system, policies, control mapping, audit readiness |
 | AI risk and model governance specialist | Delivery | AI inventory, impact and risk assessment, treatment |
 | Cybersecurity specialist | Delivery | Threats, access, logging, supplier security, incident controls |
 | Data and AI testing analyst | Delivery | Data quality, performance and fairness tests |
-| PMO and documentation coordinator | Delivery | RAID log, minutes, evidence store, document control, training records |
+| PMO and documentation lead | Delivery | RAID log, minutes, evidence store and indexing, document control, training records |
 | Executive sponsor | Client | Scope, budget, closure, escalations |
 | Head of Talent Acquisition | Client | Business owner of the hiring process |
 | CTO | Client | Technical release recommendation, supplier escalation, fallback exercise |
@@ -29,10 +29,10 @@ R = does the work, A = accountable, C = consulted, I = informed.
 | Activity | Programme lead | Specialists | Control owners | Committee | Sponsor | Auditor |
 |---|---|---|---|---|---|---|
 | Charter and plan | A | R | C | I | A (approve) | I |
-| AI risk assessment | A (direct and review) | R | C | I | I | I |
+| AI risk assessment | A (own the method, review and challenge) | R | C | I | I | I |
 | Risk treatment | A | R | R | C | I | I |
 | Control implementation | A | R | R | I | I | I |
-| Specialist testing | A | R | C | I | I | I |
+| Specialist testing | A (own test approach and acceptance) | R | C | I | I | I |
 | Audit and retest | C | C | R (provide evidence) | I | I | R |
 | Finding closure | R (recommend) | R | R (fix) | I | I | R (verify) |
 | Risk acceptance | C | C | C | A | C | I |

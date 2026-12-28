@@ -5,7 +5,7 @@
 | Party | Role |
 |---|---|
 | My specialists | Specialist tests T-01 to T-12 and evidence preparation |
-| Me | Set audit readiness criteria and evidence expectations, briefed testers, reviewed samples, classified findings with the team, recommended closure |
+| Me | Set audit readiness criteria and the evidence standard, briefed testers on each control objective, reviewed samples, scoring and workpapers for sufficiency, classified findings (design, operating or evidence gap) and severity with the team, checked each fix against its finding and recommended closure |
 | Client control owners | Owned and operated each control, and fixed findings |
 | Client-appointed independent auditor | Tested the 26 controls and retested after fixes |
 

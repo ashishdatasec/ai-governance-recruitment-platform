@@ -1,6 +1,6 @@
 # 07. Legal and Regulatory Mapping
 
-I managed legal applicability with the client's counsel. Counsel owned every legal interpretation. I collected counsel's input, tracked actions and made sure findings reached the right owner. This is not legal advice.
+Counsel owned every legal interpretation. My part was to turn each obligation into something testable: a control, a test and an evidence requirement, traced in the register, and to make sure findings reached the right owner. This is not legal advice.
 
 | Law or framework | Why it mattered for recruitment AI | What the programme did |
 |---|---|---|

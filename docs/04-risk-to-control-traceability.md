@@ -18,4 +18,4 @@ Each risk maps to controls and tests, so nothing sits in the register without so
 | R-12 Material model or configuration change | CHG-01, VAL-01, MON-01 | T-05, T-12 | Change approval and revalidation |
 | R-13 Service outage or failed fallback | BCP-01, INC-01, SEC-01 | T-12 (live exercise) | Manual fallback and recovery exercise |
 
-Control IDs are short project codes. Examples: FAIR-01 fairness, HUM-01 human oversight, SEC-01 access and logging, SUP-01 supplier, CHG-01 change, MON-01 monitoring, XFR-01 cross-border transfer, INC-01 incident, BCP-01 continuity.
+Control IDs are short project codes (each control has an objective, owner, frequency, evidence and test). Examples: FAIR-01 fairness, HUM-01 human oversight, SEC-01 access and logging, SUP-01 supplier, CHG-01 change, MON-01 monitoring, XFR-01 cross-border transfer, INC-01 incident, BCP-01 continuity.

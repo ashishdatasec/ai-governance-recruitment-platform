@@ -1,6 +1,6 @@
 # 12. Technical Method Notes
 
-How the technical work on an AI governance programme is specified, performed and challenged. On this engagement my specialists performed the risk scoring and control tests. My job as programme lead was to set the technical standard, brief the testers, review the evidence and challenge weak results. This page records the method I hold them to.
+How the technical work on an AI governance programme is specified, performed and challenged. On this engagement my specialists carried out the risk scoring and control tests. I owned the technical standard: I set it, briefed the testers, reviewed the evidence and challenged weak results. I know every step well enough to take over any workstream if a specialist is unavailable. This page records the method.
 
 ## 1. Framework mapping
 
@@ -64,4 +64,4 @@ One chain: **risk, control, test, evidence, finding, corrective action, residual
 
 ## 8. What I do not do
 
-I do not perform the tests myself, act as independent auditor, give legal opinions, or certify a system. I specify, review, challenge, decide what needs rework and escalate.
+I do not act as independent auditor, give legal opinions, or certify a system. I specify, review, challenge, decide what needs rework and escalate, and I can cover a specialist workstream when needed.

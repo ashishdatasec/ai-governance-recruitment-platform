@@ -1,6 +1,6 @@
 # 03. Control Testing
 
-The specialists on my team designed and ran the tests. I set the test plan with them, reviewed every result, decided what needed rework and reported outcomes to the committee. A client-appointed independent auditor separately audited and retested the controls.
+The specialists on my team prepared and ran the tests. I set the test plan and acceptance criteria with them, challenged sample sizes, metrics and conclusions, reviewed every result and its evidence, decided what needed rework and reported outcomes to the committee. A client-appointed independent auditor separately audited and retested the controls.
 
 ## Core test areas
 

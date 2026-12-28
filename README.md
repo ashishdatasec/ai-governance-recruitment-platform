@@ -39,11 +39,13 @@ The client used AI to read CVs, score and rank candidates and suggest shortlists
 
 ## What I did as programme lead
 
-- Recruited and briefed the 7 specialists, set the plan, split the work and defined what each role owned.
-- Ran weekly workstream reviews, fortnightly risk and issue reviews and a monthly steering committee, with a formal gate before each stage.
+- Recruited the 7 specialists and built the team around the technical work: process, ISO/IEC 42001 management system, AI risk and model governance, cybersecurity, and data and AI testing. Set the plan, work packages, definition of done and a named reviewer for each.
+- Ran weekly workstream reviews, fortnightly risk and issue reviews and a monthly steering committee, with a formal gate before each stage. Each gate was passed on evidence and traceability (risk to control to test to finding), not on status reports.
 - Owned the technical assurance standard for risk assessment and control testing: set the scope and the evidence expectations, briefed the testers on each control objective, reviewed samples, scoring and results line by line, sent back weak work, and escalated what was beyond the team's authority.
-- Held key decisions under pressure: no candidate rejected only on an AI score, fairness, privacy and security tests kept as release gates, and no risk status changed to show green.
+- Held key decisions under pressure: no candidate rejected only on an AI score (GDPR Art. 22 and EU AI Act human oversight), fairness, privacy and security tests kept as release gates, and no risk status changed to show green.
 - Controlled schedule, scope and delivery cost, and handed over a working AI governance office.
+
+**Technical continuity.** I am technical, not only a manager. I know each specialist workstream well enough to take it over if a specialist is unavailable: building the AI inventory, scoring risks on a defined scale, designing a control test and its sample, calculating selection-rate ratios and error rates, and judging whether evidence is sufficient. That is why the plan never depended on one person.
 
 **Boundary:** specialists carried out the day-to-day scoring and test execution to the standard I set and reviewed. The independent auditor was appointed by the client and was separate from my team.
 
