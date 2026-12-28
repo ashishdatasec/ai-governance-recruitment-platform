@@ -41,11 +41,11 @@ The client used AI to read CVs, score and rank candidates and suggest shortlists
 
 - Recruited and briefed the 7 specialists, set the plan, split the work and defined what each role owned.
 - Ran weekly workstream reviews, fortnightly risk and issue reviews and a monthly steering committee, with a formal gate before each stage.
-- Directed the risk assessment and control testing done by the specialists. I set scope and evidence expectations, briefed the testers, reviewed samples and results, and escalated what was beyond the team's authority.
+- Owned the technical assurance standard for risk assessment and control testing: set the scope and the evidence expectations, briefed the testers on each control objective, reviewed samples, scoring and results line by line, sent back weak work, and escalated what was beyond the team's authority.
 - Held key decisions under pressure: no candidate rejected only on an AI score, fairness, privacy and security tests kept as release gates, and no risk status changed to show green.
 - Controlled schedule, scope and delivery cost, and handed over a working AI governance office.
 
-**Boundary:** the specialists performed the risk assessments and control tests. The independent auditor was appointed by the client and was separate from my team.
+**Boundary:** specialists carried out the day-to-day scoring and test execution to the standard I set and reviewed. The independent auditor was appointed by the client and was separate from my team.
 
 ## Repository map
 

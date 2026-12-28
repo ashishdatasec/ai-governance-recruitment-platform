@@ -27,7 +27,7 @@ I do claim:
 - I can explain how an AI risk assessment, control test and audit are performed, and I know what good evidence looks like.
 
 I do not claim:
-- That I performed the control tests or the risk scoring myself. My specialists did.
+- That I executed the control tests or the risk scoring myself. My specialists executed them to the standard I set and reviewed.
 - That I acted as the independent auditor on this engagement. The client appointed a separate independent auditor.
 - That I give legal advice. Legal interpretation sits with the client's counsel.
 - That the programme delivers ISO certification. Certification is a separate audit by an accredited body.

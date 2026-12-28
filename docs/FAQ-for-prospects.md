@@ -6,7 +6,7 @@ Questions prospects usually ask me, answered here so our first call can go strai
 It came by a senior referral. I recruited a team of 7 experienced independent specialists to deliver it.
 
 **What was your role?**
-Programme lead. I owned delivery: plan, scope, schedule, cost, stakeholders, governance and closure. I directed the specialists' risk assessment and control testing, reviewed their results and took decisions to the committee.
+Programme lead. I owned delivery: plan, scope, schedule, cost, stakeholders, governance and closure. I owned the technical standard for the risk assessment and control testing, reviewed every result and took decisions to the committee.
 
 **What did the specialists do, and what did you do?**
 The specialists identified and scored risks, implemented controls and ran tests. I set the scope and the acceptance standard, briefed them on each control's objective, reviewed their samples and results, challenged gaps, classified findings with them and recommended closure.
