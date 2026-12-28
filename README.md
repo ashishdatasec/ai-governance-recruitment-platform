@@ -1,6 +1,6 @@
 # Enterprise AI Governance Programme: AI-Powered Recruitment Platform
 
-How I run an AI governance programme, from charter to audit-ready handover. This repository is a sanitized case study of one independent freelance engagement for an AI-powered recruitment platform operating across India, the USA and the EU.
+How I run an AI governance programme, from charter to audit-ready handover. This repository is a sanitized record of a real, live engagement I delivered: one independent freelance programme for an AI-powered recruitment platform operating across India, the USA and the EU, 5 June to 2 December 2026. Client details are removed only because of the NDA.
 
 > **NDA notice.** The client, the platform, the supplier and all people are not named. This repository holds no client data, no signed audit records, no evidence and no commercial figures. Signed reports, test evidence and approvals stay in the client's confidential repository. Registers and templates here are sanitized and illustrative.
 
