@@ -16,13 +16,14 @@ How I run an AI governance programme, from charter to audit-ready handover. This
 | How I handle pressure and disagreement | [`docs/09-conflicts-and-decisions.md`](docs/09-conflicts-and-decisions.md) |
 | Which laws and frameworks were in scope | [`docs/07-legal-and-regulatory-mapping.md`](docs/07-legal-and-regulatory-mapping.md) |
 | A 3-page plain-language flow of the whole project | [`docs/project-flow-summary.pdf`](docs/project-flow-summary.pdf) |
+| The technical method I hold the team to | [`docs/12-technical-method-notes.md`](docs/12-technical-method-notes.md) |
 | Templates I use on engagements | [`templates/`](templates/) |
 
 ## At a glance
 
 | Item | Detail |
 |---|---|
-| My role | Programme lead (independent consultant) |
+| My role | AI Governance Lead and programme lead (independent consultant) |
 | Period | 5 June 2026 to 2 December 2026 |
 | Team | 7 independent specialists that I recruited and led |
 | Frameworks | ISO/IEC 42001, NIST AI RMF, EU AI Act readiness |
@@ -65,6 +66,7 @@ docs/
   09-conflicts-and-decisions.md
   10-lessons-learned.md
   11-handover-and-90-day-assurance.md
+  12-technical-method-notes.md
   project-flow-summary.pdf
 data/risk-register.csv
 templates/                 blank templates for your own programme
