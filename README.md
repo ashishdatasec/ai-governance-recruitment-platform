@@ -1,2 +1,78 @@
-# ai-governance-recruitment-platform
-How I run an AI governance programme: sanitized case study
+# Enterprise AI Governance Programme: AI-Powered Recruitment Platform
+
+How I run an AI governance programme, from charter to audit-ready handover. This repository is a sanitized case study of one independent freelance engagement for an AI-powered recruitment platform operating across India, the USA and the EU.
+
+> **NDA notice.** The client, the platform, the supplier and all people are not named. This repository holds no client data, no signed audit records, no evidence and no commercial figures. Signed reports, test evidence and approvals stay in the client's confidential repository. Registers and templates here are sanitized and illustrative.
+
+## For a prospective client: start here
+
+| You want to know | Go to |
+|---|---|
+| How a programme like this is run, start to finish | [`docs/00-how-i-run-an-ai-governance-programme.md`](docs/00-how-i-run-an-ai-governance-programme.md) |
+| Answers to the questions prospects usually ask | [`docs/FAQ-for-prospects.md`](docs/FAQ-for-prospects.md) |
+| My credentials, and what I do and do not claim | [`CREDENTIALS.md`](CREDENTIALS.md) |
+| What the audit found and how it closed | [`docs/06-audit-approach-and-outcomes.md`](docs/06-audit-approach-and-outcomes.md) |
+| Who did what, on both sides | [`docs/08-roles-and-raci.md`](docs/08-roles-and-raci.md) |
+| How I handle pressure and disagreement | [`docs/09-conflicts-and-decisions.md`](docs/09-conflicts-and-decisions.md) |
+| Which laws and frameworks were in scope | [`docs/07-legal-and-regulatory-mapping.md`](docs/07-legal-and-regulatory-mapping.md) |
+| A 3-page plain-language flow of the whole project | [`docs/project-flow-summary.pdf`](docs/project-flow-summary.pdf) |
+| Templates I use on engagements | [`templates/`](templates/) |
+
+## At a glance
+
+| Item | Detail |
+|---|---|
+| My role | Programme lead (independent consultant) |
+| Period | 5 June 2026 to 2 December 2026 |
+| Team | 7 independent specialists that I recruited and led |
+| Frameworks | ISO/IEC 42001, NIST AI RMF, EU AI Act readiness |
+| Risks managed | 13 |
+| Controls | 26 tested through 3 audit and retest rounds |
+| Audit result | Round 1: 20 effective, 4 partly, 2 not effective. Round 2: 24 effective. Round 3: all 26 effective. |
+| Change requests | 4, all through change control |
+| Close | Final risks R-09 and R-13 formally accepted by the AI Governance Committee on 2 December 2026 |
+
+## The problem
+
+The client used AI to read CVs, score and rank candidates and suggest shortlists. Hiring decisions affect people, and employment AI is treated as high risk under the EU AI Act. The client needed clear owners, tested controls and proof of fairness and human oversight that it could defend to leaders, customers and regulators.
+
+## What I did as programme lead
+
+- Recruited and briefed the 7 specialists, set the plan, split the work and defined what each role owned.
+- Ran weekly workstream reviews, fortnightly risk and issue reviews and a monthly steering committee, with a formal gate before each stage.
+- Directed the risk assessment and control testing done by the specialists. I set scope and evidence expectations, briefed the testers, reviewed samples and results, and escalated what was beyond the team's authority.
+- Held key decisions under pressure: no candidate rejected only on an AI score, fairness, privacy and security tests kept as release gates, and no risk status changed to show green.
+- Controlled schedule, scope and delivery cost, and handed over a working AI governance office.
+
+**Boundary:** the specialists performed the risk assessments and control tests. The independent auditor was appointed by the client and was separate from my team.
+
+## Repository map
+
+```
+README.md                  this page
+CREDENTIALS.md             certifications, and what I do and do not claim
+docs/
+  00-how-i-run-an-ai-governance-programme.md
+  FAQ-for-prospects.md
+  01-charter-and-delivery-plan.md
+  02-risk-register.md
+  03-control-testing.md
+  04-risk-to-control-traceability.md
+  05-governance-and-decisions.md
+  06-audit-approach-and-outcomes.md
+  07-legal-and-regulatory-mapping.md
+  08-roles-and-raci.md
+  09-conflicts-and-decisions.md
+  10-lessons-learned.md
+  11-handover-and-90-day-assurance.md
+  project-flow-summary.pdf
+data/risk-register.csv
+templates/                 blank templates for your own programme
+```
+
+## Standards and laws referenced
+
+ISO/IEC 42001, NIST AI Risk Management Framework, EU AI Act, GDPR Article 22, India DPDP Act, New York City Local Law 144. Legal interpretation was owned by the client's counsel. Nothing here is legal advice.
+
+---
+Ashish Kumar Jha | [LinkedIn](https://www.linkedin.com/in/infosecashish)

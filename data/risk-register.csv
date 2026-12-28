@@ -1,0 +1,14 @@
+id,risk,inherent_likelihood,inherent_impact,inherent_score,residual_likelihood,residual_impact,residual_score
+R-01,Unfair ranking outcomes across candidate groups,4,4,16,3,3,9
+R-02,Candidate data used beyond stated purpose,4,4,16,2,3,6
+R-03,Candidate data exposed through supplier support access,4,5,20,3,4,12
+R-04,Recruiter over-reliance on the AI score,3,3,9,2,3,6
+R-05,Poor or incomplete CV and job data,3,2,6,2,2,4
+R-06,Model drift or degraded performance,4,4,16,3,4,12
+R-07,Incorrect regulatory role or classification,4,5,20,3,4,12
+R-08,Supplier fails to provide complete model evidence,4,4,16,3,4,12
+R-09,Unauthorised access or manipulation,4,5,20,3,4,12
+R-10,Unclear candidate transparency or contest route,2,3,6,1,2,2
+R-11,Cross-border transfer or remote access not covered by a transfer assessment,4,5,20,2,4,8
+R-12,Material model or configuration change deployed without impact review and revalidation,4,4,16,2,3,6
+R-13,Recruitment service outage or failed manual fallback,3,4,12,3,4,12
