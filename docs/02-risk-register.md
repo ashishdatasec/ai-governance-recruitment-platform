@@ -5,7 +5,7 @@ Scoring is Likelihood × Impact (1 to 5 each). Bands: 1 to 6 Low, 7 to 11 Medium
 | ID | Risk | Inherent | Residual |
 |---|---|---|---|
 | R-01 | Unfair ranking outcomes across candidate groups | 4×4 = 16 High | 3×3 = 9 Medium |
-| R-02 | Candidate data used beyond stated purpose | 4×4 = 16 High | 2×3 = 6 Medium |
+| R-02 | Candidate data used beyond stated purpose | 4×4 = 16 High | 2×3 = 6 Low |
 | R-03 | Candidate data exposed through supplier support access | 4×5 = 20 High | 3×4 = 12 High |
 | R-04 | Recruiter over-reliance on the AI score | 3×3 = 9 Medium | 2×3 = 6 Medium |
 | R-05 | Poor or incomplete CV and job data | 3×2 = 6 Medium | 2×2 = 4 Low |
