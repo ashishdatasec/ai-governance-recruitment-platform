@@ -6,13 +6,13 @@ Questions prospects usually ask me, answered here so our first call can go strai
 It came by a senior referral. I recruited a team of 7 experienced independent specialists to deliver it.
 
 **What was your role?**
-Programme lead. I owned delivery: plan, scope, schedule, cost, stakeholders, governance and closure. I owned the technical standard for the risk assessment and control testing, reviewed every result and took decisions to the committee.
+I was the AI Governance Auditor and Programme Lead. I led programme delivery and audit/assurance activities: scope, schedule, cost, stakeholders, governance, audit criteria, control objectives, test approach and evidence standards. I reviewed risk scoring, samples and results, challenged gaps, classified findings with the team, reviewed corrective-action evidence and recommended closure.
 
 **What did the specialists do, and what did you do?**
-The specialists identified and scored risks, implemented controls and ran tests. I set the scope and the acceptance standard, briefed them on each control's objective, reviewed their samples and results, challenged gaps, classified findings with them and recommended closure.
+The specialists carried out their assigned risk assessment, control implementation and specialist testing work. I set the scope and acceptance standard, briefed them on control objectives, reviewed samples and results, challenged gaps, classified findings with the team and recommended closure.
 
-**Who audited the work?**
-A separate independent auditor appointed by the client. The auditor reported to the client, did not design or own any control and was not part of my team.
+**Who conducted the independent audit?**
+A separate independent auditor appointed by the client. The auditor reported to the client, did not design or own any control and was not part of my team. My programme and audit/assurance leadership role was separate from that independent auditor role.
 
 **What was the audit outcome?**
 Three rounds. Round 1: 20 of 26 controls effective, 4 partly, 2 not, with 2 major and 6 minor findings and no critical findings. Round 2: 24 effective. Round 3: all 26 effective. Details in `06-audit-approach-and-outcomes.md`.
@@ -36,10 +36,10 @@ On this engagement, 7 specialists plus me, across process, ISO 42001, AI risk, c
 This one ran 6 months in 6 stages with a gate at the end of each.
 
 **What do you need from us to start?**
-An executive sponsor, a business owner, access to technology, security, privacy and legal leads, counsel, and agreement that an independent auditor will be appointed separately.
+An executive sponsor, a business owner, access to technology, security, privacy and legal leads, counsel, and agreement that an independent auditor will be appointed separately where independent assurance is required.
 
 **What will you not do?**
-Build or replace your AI model, give a legal opinion, certify your system, or act as your independent auditor.
+Build or replace your AI model, give a legal opinion or claim to be the client-appointed independent auditor on this engagement.
 
-**Can I see the real documents?**
-No. They are confidential under the client's NDA. This repository holds sanitized samples and the method. References can be arranged only with the client's consent.
+**Can I see the signed audit documents?**
+No. They are confidential under the client's NDA. This repository describes the work at a level that can be disclosed and provides blank templates and reusable methods. References can be arranged only with the client's consent.
