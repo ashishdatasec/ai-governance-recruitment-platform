@@ -15,7 +15,7 @@ Scoring is Likelihood × Impact (1 to 5 each). Bands: 1 to 6 Low, 7 to 11 Medium
 | R-09 | Unauthorised access or manipulation | 4×5 = 20 High | 3×4 = 12 High |
 | R-10 | Unclear candidate transparency or contest route | 2×3 = 6 Low | 1×2 = 2 Low |
 | R-11 | Cross-border transfer or remote access not covered by a transfer assessment | 4×5 = 20 High | 2×4 = 8 Medium |
-| R-12 | Material model or configuration change deployed without impact review and revalidation | 4×4 = 16 High | 2×3 = 6 Medium |
+| R-12 | Material model or configuration change deployed without impact review and revalidation | 4×4 = 16 High | 2×3 = 6 Low |
 | R-13 | Recruitment service outage or failed manual fallback | 3×4 = 12 High | 3×4 = 12 High |
 
 ## Closure position
