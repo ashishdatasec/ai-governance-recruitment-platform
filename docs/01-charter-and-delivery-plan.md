@@ -24,7 +24,7 @@ The recruitment use case was escalated for a high-risk classification review, be
 
 | Role | Accountability |
 |---|---|
-| AI Governance Lead and programme lead (me) | Technical assurance standard (risk method, control objectives, test approach, evidence criteria), review and challenge of scoring and test results, overall delivery, schedule, budget, steering, decisions, escalation, closure |
+| AI Governance Auditor and Programme Lead (me) | Led the programme and audit/assurance work; owned the assessment scope, risk method, audit criteria, control objectives, test approach and evidence standard; reviewed and challenged risk scoring and test results; managed delivery, schedule, budget, steering, decisions, escalation and closure |
 | Business analyst and process lead | Requirements, process maps, workshops, procedures |
 | ISO/IEC 42001 lead | Management system structure, policies, control mapping, audit readiness |
 | AI risk and model governance specialist | AI inventory, impact and risk assessment, lifecycle, risk treatment |
