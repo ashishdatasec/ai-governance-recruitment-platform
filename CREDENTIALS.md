@@ -1,19 +1,18 @@
 # Credentials
 
-## Certifications relevant to AI governance work
+## Professional credentials
 
-| Credential | Area |
-|---|---|
-| PMP (Project Management Professional) | Project delivery and governance |
-| ISO/IEC 42001 Lead Auditor | Auditing an AI management system |
-| ISO/IEC 42001 Lead Implementer | Implementing an AI management system |
-| ISO/IEC 27001 Lead Auditor | Information security management audit |
-| GDPR Lead Implementer | Privacy law implementation |
-| DPDP Lead Implementer | India's Digital Personal Data Protection Act |
-| WDTD AI GRC Audit Programme | AI governance, risk and compliance auditing |
+- Project Management Professional (PMP) – Project Management Institute.
+- ISO/IEC 27001:2022 Information Security Management System Lead Auditor.
+- ISO/IEC 42001:2023 Artificial Intelligence Management System Lead Auditor.
+- ISO/IEC 42001:2023 Artificial Intelligence Management System Lead Implementer.
+- SAFe (Scaled Agile Framework).
+- Certified GDPR Lead Implementer.
+- DPDP Lead Implementer.
+- Certified AI Security Specialist (CAISS).
+- Certified NIST CSF 2.0 Lead Implementer.
 
-Certificate details and issuer links are available on request. I will share them during due diligence.
-
+These credentials are listed consistently across my professional portfolios. Certificate details and issuer information can be provided for verification during professional due diligence.
 ## Experience this repository shows
 
 - Led an end-to-end AI governance programme for an AI-powered recruitment platform.
