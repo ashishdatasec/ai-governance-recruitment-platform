@@ -1,6 +1,6 @@
 # Enterprise AI Governance Programme: AI-Powered Recruitment Platform
 
-How I led an AI governance programme, including audit and assurance activities, from charter to audit-ready handover. This repository describes a real engagement I delivered for an AI-powered recruitment platform operating across India, the USA and the EU, from 5 June to 2 December 2026. Client details and restricted engagement material are withheld in line with confidentiality obligations.
+How I led an AI governance programme, including programme-level audit and assurance activities, from charter to audit-ready handover. This repository describes a real engagement I delivered for an AI-powered recruitment platform operating across India, the USA and the EU, from 5 June to 2 December 2026. Client details and restricted engagement material are withheld in line with confidentiality obligations.
 
 > **Confidentiality notice.** The client, platform, supplier and individuals are not identified. Client data, signed audit records, evidence, approvals and commercial information are not published here. Signed reports, test evidence and approvals remain in the client's confidential repository. The project description is limited to information that can be disclosed. Blank templates and reusable method notes are provided for professional reference and must be adapted to each engagement.
 
@@ -23,7 +23,7 @@ How I led an AI governance programme, including audit and assurance activities, 
 
 | Item | Detail |
 |---|---|
-| My role | AI Governance Auditor and Programme Lead (independent consultant) |
+| My role | AI Governance Programme Lead | Audit & Assurance Lead (independent consultant) |
 | Period | 5 June 2026 to 2 December 2026 |
 | Team | 7 independent specialists that I recruited and led |
 | Frameworks | ISO/IEC 42001, NIST AI RMF, EU AI Act readiness |
