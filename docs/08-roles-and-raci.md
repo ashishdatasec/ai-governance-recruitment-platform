@@ -6,7 +6,7 @@ R = does the work, A = accountable, C = consulted, I = informed.
 
 | Role | Side | Main job |
 |---|---|---|
-| AI Governance Lead and programme lead (me) | Delivery | Technical assurance standard, review and challenge of risk scoring and test results, plan, scope, schedule, cost, stakeholders, governance, escalation, closure |
+| AI Governance Auditor and Programme Lead (me) | Delivery | Led programme delivery and audit/assurance work; owned the assessment scope, audit criteria, risk method, control objectives, test approach and evidence standard; reviewed and challenged risk scoring and test results; managed plan, scope, schedule, cost, stakeholders, governance, escalation and closure |
 | Process and requirements lead | Delivery | Workshops, process maps, procedures |
 | ISO/IEC 42001 lead | Delivery | Management system, policies, control mapping, audit readiness |
 | AI risk and model governance specialist | Delivery | AI inventory, impact and risk assessment, treatment |
@@ -22,19 +22,19 @@ R = does the work, A = accountable, C = consulted, I = informed.
 | Privacy and legal counsel | Client | Legal interpretation, notices, notification decisions |
 | Control owners | Client | Run their controls day to day |
 | AI Governance Committee | Client | Approves AI use, accepts or rejects risks and change requests |
-| Independent auditor | Client-appointed, separate | Tests controls and retests after fixes |
+| Independent auditor | Client-appointed, separate | Independently tests controls and retests after fixes |
 
 ## RACI for the main activities
 
-| Activity | Programme lead | Specialists | Control owners | Committee | Sponsor | Auditor |
+| Activity | Programme and audit lead | Specialists | Control owners | Committee | Sponsor | Independent auditor |
 |---|---|---|---|---|---|---|
 | Charter and plan | A | R | C | I | A (approve) | I |
 | AI risk assessment | A (own the method, review and challenge) | R | C | I | I | I |
 | Risk treatment | A | R | R | C | I | I |
 | Control implementation | A | R | R | I | I | I |
 | Specialist testing | A (own test approach and acceptance) | R | C | I | I | I |
-| Audit and retest | C | C | R (provide evidence) | I | I | R |
-| Finding closure | R (recommend) | R | R (fix) | I | I | R (verify) |
+| Audit and independent retest | C | C | R (provide evidence) | I | I | R |
+| Finding closure | R (recommend) | R | R (fix) | I | I | R (independent verification) |
 | Risk acceptance | C | C | C | A | C | I |
 | Change requests | R | C | C | A | I | I |
 | Final handover | R | R | R | A | A | I |
