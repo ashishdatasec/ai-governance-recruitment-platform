@@ -6,7 +6,7 @@ Questions prospects usually ask me, answered here so our first call can go strai
 It came by a senior referral. I recruited a team of 7 experienced independent specialists to deliver it.
 
 **What was your role?**
-I was the AI Governance Auditor and Programme Lead. I led programme delivery and audit/assurance activities: scope, schedule, cost, stakeholders, governance, audit criteria, control objectives, test approach and evidence standards. I reviewed risk scoring, samples and results, challenged gaps, classified findings with the team, reviewed corrective-action evidence and recommended closure.
+I was the AI Governance Programme Lead and Audit & Assurance Lead. I led programme delivery and audit/assurance activities: scope, schedule, cost, stakeholders, governance, audit criteria, control objectives, test approach and evidence standards. I reviewed risk scoring, samples and results, challenged gaps, classified findings with the team, reviewed corrective-action evidence and recommended closure.
 
 **What did the specialists do, and what did you do?**
 The specialists carried out their assigned risk assessment, control implementation and specialist testing work. I set the scope and acceptance standard, briefed them on control objectives, reviewed samples and results, challenged gaps, classified findings with the team and recommended closure.
