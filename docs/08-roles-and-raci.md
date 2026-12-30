@@ -6,7 +6,7 @@ R = does the work, A = accountable, C = consulted, I = informed.
 
 | Role | Side | Main job |
 |---|---|---|
-| AI Governance Auditor and Programme Lead (me) | Delivery | Led programme delivery and audit/assurance work; owned the assessment scope, audit criteria, risk method, control objectives, test approach and evidence standard; reviewed and challenged risk scoring and test results; managed plan, scope, schedule, cost, stakeholders, governance, escalation and closure |
+| AI Governance Programme Lead and Audit & Assurance Lead (me) | Delivery | Led programme delivery and audit/assurance work; owned the assessment scope, audit criteria, risk method, control objectives, test approach and evidence standard; reviewed and challenged risk scoring and test results; managed plan, scope, schedule, cost, stakeholders, governance, escalation and closure |
 | Process and requirements lead | Delivery | Workshops, process maps, procedures |
 | ISO/IEC 42001 lead | Delivery | Management system, policies, control mapping, audit readiness |
 | AI risk and model governance specialist | Delivery | AI inventory, impact and risk assessment, treatment |
