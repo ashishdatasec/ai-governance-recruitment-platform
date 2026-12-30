@@ -23,7 +23,7 @@ How I led an AI governance programme, including programme-level audit and assura
 
 | Item | Detail |
 |---|---|
-| My role | AI Governance Programme Lead | Audit & Assurance Lead (independent consultant) |
+| My role | AI Governance Programme Lead and Audit & Assurance Lead (independent consultant) |
 | Period | 5 June 2026 to 2 December 2026 |
 | Team | 7 independent specialists that I recruited and led |
 | Frameworks | ISO/IEC 42001, NIST AI RMF, EU AI Act readiness |
