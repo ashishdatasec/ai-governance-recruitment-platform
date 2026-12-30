@@ -4,17 +4,17 @@
 
 | Party | Role |
 |---|---|
-| My specialists | Specialist tests T-01 to T-12 and evidence preparation |
-| Me | Set audit readiness criteria and the evidence standard, briefed testers on each control objective, reviewed samples, scoring and workpapers for sufficiency, classified findings (design, operating or evidence gap) and severity with the team, checked each fix against its finding and recommended closure |
+| Me – AI Governance Auditor and Programme Lead | Led programme delivery and audit/assurance planning; set the assessment scope, audit criteria, evidence standard and control objectives; briefed testers; reviewed samples, scoring and workpapers; challenged evidence and conclusions; classified findings with the team; reviewed corrective-action evidence and recommended closure |
+| My specialists | Specialist tests T-01 to T-12 and evidence preparation, under the agreed workstream responsibilities |
 | Client control owners | Owned and operated each control, and fixed findings |
-| Client-appointed independent auditor | Tested the 26 controls and retested after fixes |
+| Client-appointed independent auditor | Independently tested the 26 controls and retested after fixes |
 
-The independent auditor did not design, implement or own any control under test, was not part of my team, and reported to the client.
+The client-appointed independent auditor did not design, implement or own any control under test, was not part of my team, and reported to the client. My programme and audit/assurance leadership role did not replace that independent audit.
 
 ## Audit method
 
 - Review of approved policies, registers, procedures and committee records
-- Interviews and walkthroughs with HR, IT, privacy, security, procurement and model owners
+- Stakeholder discussions and process walkthroughs with HR, IT, privacy, security, procurement and model owners
 - Sample testing of access, approvals, change records, test evidence, training and monitoring artefacts
 - Trace from each risk to its control, evidence, test result, finding and corrective action
 
@@ -49,4 +49,4 @@ A six-month project can show that controls were designed and operating at test t
 
 ## What stays confidential
 
-The signed audit report, workpapers and evidence are held in the client's confidential repository and are not shared.
+The signed independent audit report, workpapers and evidence are held in the client's confidential repository and are not shared here.
