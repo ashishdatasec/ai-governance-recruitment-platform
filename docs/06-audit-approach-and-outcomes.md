@@ -4,7 +4,7 @@
 
 | Party | Role |
 |---|---|
-| Me – AI Governance Auditor and Programme Lead | Led programme delivery and audit/assurance planning; set the assessment scope, audit criteria, evidence standard and control objectives; briefed testers; reviewed samples, scoring and workpapers; challenged evidence and conclusions; classified findings with the team; reviewed corrective-action evidence and recommended closure |
+| Me – AI Governance Programme Lead and Audit & Assurance Lead | Led programme delivery and audit/assurance planning; set the assessment scope, audit criteria, evidence standard and control objectives; briefed testers; reviewed samples, scoring and workpapers; challenged evidence and conclusions; classified findings with the team; reviewed corrective-action evidence and recommended closure |
 | My specialists | Specialist tests T-01 to T-12 and evidence preparation, under the agreed workstream responsibilities |
 | Client control owners | Owned and operated each control, and fixed findings |
 | Client-appointed independent auditor | Independently tested the 26 controls and retested after fixes |
