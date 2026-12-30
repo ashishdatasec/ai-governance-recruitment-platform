@@ -1,4 +1,4 @@
-# 02. AI Risk Register (sanitized)
+# 02. AI Risk Register
 
 Scoring is Likelihood × Impact (1 to 5 each). Bands: 1 to 6 Low, 7 to 11 Medium, 12 and above High, matching the register used on the project.
 
