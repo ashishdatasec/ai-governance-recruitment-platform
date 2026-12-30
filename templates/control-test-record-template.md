@@ -14,7 +14,7 @@
 
 - Population (what exists in total):
 - Sample size and how it was chosen:
-- Method (document review, interview, walkthrough, sample test, re-performance):
+- Method (document review, stakeholder discussion, walkthrough, sample test, re-performance):
 - Evidence expected:
 
 ## Evidence reviewed
